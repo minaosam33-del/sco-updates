@@ -1,8 +1,8 @@
 {
-  "versionCode": 63,
-  "versionName": "0.63",
-  "url": "https://github.com/minaosam33-del/sco-updates/releases/download/v0.63/sco-0.63.apk",
-  "sha256": "559928c409263027347ef9331edd15b67c3f76e780e7d7ee6a5aec11c0197db5",
+  "versionCode": 64,
+  "versionName": "0.64",
+  "url": "https://github.com/minaosam33-del/sco-updates/releases/download/v0.64/sco-0.64.apk",
+  "sha256": "6e1c9d89bb73f7811527a3c3b6f7c7d9cd17e802b353f56ff25f15a39d15049e",
   "bytes": 41981017,
-  "notes": "الماتشات الجديدة بقت بتنزل لوحدها: التطبيق بيسأل على جدول الاتحاد كل ما تفتحه، ولو في ماتش جديد بيظهر، ولو ماتش اتأجل أو نتيجته اتغيرت بيقولك وتوافق انت الأول."
+  "notes": "الماتشات الجديدة بقت بتنزل لوحدها من جدول الاتحاد: لو في ماتش جديد بيظهر، ولو ماتش اتأجل أو نتيجته اتغيرت بيقولك وتوافق انت الأول."
 }
